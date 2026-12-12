@@ -356,9 +356,18 @@ The interactive web application includes eight sections:
 
 ### Live Demo
 
-The public application link will be added after deployment.
+[![Streamlit App](https://img.shields.io/badge/Live_Dashboard-2C5530?logo=streamlit&logoColor=white)](https://sdu-student-success-analytics.streamlit.app/)
 
----
+Explore the interactive academic analytics dashboard,
+statistical results, machine learning evaluation,
+and scenario simulator.
+
+[Launch Interactive Dashboard](https://sdu-student-success-analytics.streamlit.app/)
+
+### Application Preview
+
+![Streamlit Dashboard](screenshots/streamlit_overview.png)
+
 
 ## 🎨 Design System
 

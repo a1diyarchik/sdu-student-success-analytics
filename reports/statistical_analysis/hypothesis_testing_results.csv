@@ -1,0 +1,33 @@
+test,variable,outcome,statistic,p_value,effect_size,effect_type,data_source,adjusted_p_value,significant_before_correction,significant_after_correction,interpretation
+Spearman correlation,academic_support,university_satisfaction,0.8343352329677438,4.635725787801391e-79,0.8343352329677438,Spearman rho,synthetic,1.4834322520964452e-77,True,True,Statistically significant
+Spearman correlation,study_hours_code,gpa_category,0.29068323076935876,2.977782155570575e-07,0.29068323076935876,Spearman rho,synthetic,4.76445144891292e-06,True,True,Statistically significant
+Spearman correlation,workload_difficulty,gpa_category,-0.23903759147696707,2.8670517380571133e-05,-0.23903759147696707,Spearman rho,synthetic,0.00022936413904456907,True,True,Statistically significant
+Kruskal-Wallis,study_hours,gpa_category,26.650315112457143,2.339144279512053e-05,0.07678072919476997,Adjusted rank effect size,synthetic,0.00022936413904456907,True,True,Statistically significant
+Spearman correlation,deadline_completion_code,gpa_category,0.21486299558845615,0.00017691260367355558,0.21486299558845615,Spearman rho,synthetic,0.0011322406635107557,True,True,Statistically significant
+Spearman correlation,academic_stress_code,gpa_category,-0.1902906066803944,0.0009246984877147846,-0.1902906066803944,Spearman rho,synthetic,0.0036987939508591385,True,True,Statistically significant
+Chi-square test,high_workload,high_gpa,11.09620884862645,0.000865043777131442,0.19232098904892006,Cramer's V,synthetic,0.0036987939508591385,True,True,Statistically significant
+Mann-Whitney U,high_workload,gpa_category,8746.0,0.0008846364978125446,-0.21246229345819634,Rank-biserial correlation,synthetic,0.0036987939508591385,True,True,Statistically significant
+Kruskal-Wallis,workload_difficulty,gpa_category,18.03483115946848,0.0012149037255975838,0.04757569884565587,Adjusted rank effect size,synthetic,0.004319657691013631,True,True,Statistically significant
+Mann-Whitney U,high_stress,gpa_category,8924.0,0.007350742605513875,-0.1737037037037037,Rank-biserial correlation,synthetic,0.0235223763376444,True,True,Statistically significant
+Spearman correlation,attendance_code,gpa_category,0.15020187337985705,0.00917377248966745,0.15020187337985705,Spearman rho,synthetic,0.026687338151759856,True,True,Statistically significant
+Chi-square test,high_stress,high_gpa,6.367015730540818,0.011626095114936065,0.14568248270972523,Cramer's V,synthetic,0.031002920306496175,True,True,Statistically significant
+Mann-Whitney U,high_attendance,gpa_category,11860.0,0.05392395940429449,0.12651975683890582,Rank-biserial correlation,synthetic,0.1327359000721095,False,False,Not statistically significant
+Mann-Whitney U,employed,gpa_category,9900.5,0.07041560734892888,-0.11519728316725497,Rank-biserial correlation,synthetic,0.16094995965469458,False,False,Not statistically significant
+Chi-square test,study_year,high_gpa,6.117625554011896,0.10602563553904745,0.14280085847094776,Cramer's V,synthetic,0.22618802248330122,False,False,Not statistically significant
+Chi-square test,employed,high_gpa,2.12282092797371,0.1451190394617107,0.08411937802856347,Cramer's V,synthetic,0.2902380789234214,False,False,Not statistically significant
+Mann-Whitney U,ai_user,gpa_category,7372.0,0.18368134102173495,0.1099066546221017,Rank-biserial correlation,synthetic,0.3457531125115011,False,False,Not statistically significant
+Spearman correlation,employment_hours_code,gpa_category,-0.07507030765529828,0.1947488564398203,-0.07507030765529828,Spearman rho,synthetic,0.3462201892263472,False,False,Not statistically significant
+Kruskal-Wallis,faculty,gpa_category,4.188224844843149,0.24184344877231467,0.004014273124470099,Adjusted rank effect size,synthetic,0.4073152821428458,False,False,Not statistically significant
+Spearman correlation,time_management,gpa_category,0.06147160082911222,0.28856337064256443,0.06147160082911222,Spearman rho,synthetic,0.4617013930281031,False,False,Not statistically significant
+Chi-square test,high_attendance,high_gpa,1.0059785783111892,0.31586817848332593,0.05790735642130423,Cramer's V,synthetic,0.4813229386412586,False,False,Not statistically significant
+Chi-square test,faculty,high_gpa,3.3404825350933436,0.3420478567499753,0.10552223359863304,Cramer's V,synthetic,0.49752415527269134,False,False,Not statistically significant
+Kruskal-Wallis,study_year,gpa_category,2.691055092924418,0.44174952850841387,0.0,Adjusted rank effect size,synthetic,0.6146080396638801,False,False,Not statistically significant
+Spearman correlation,study_environment,gpa_category,0.039128794628634465,0.4995741736993671,0.039128794628634465,Spearman rho,synthetic,0.6660988982658228,False,False,Not statistically significant
+Spearman correlation,ai_frequency_code,gpa_category,0.029863140732024927,0.606413013627034,0.029863140732024927,Spearman rho,synthetic,0.7502259881340306,False,False,Not statistically significant
+Kruskal-Wallis,ai_frequency,gpa_category,2.589684487893471,0.6286515553606398,0.0,Adjusted rank effect size,synthetic,0.7502259881340306,False,False,Not statistically significant
+Spearman correlation,online_resources_code,gpa_category,0.02767898202020892,0.6330031774880883,0.02767898202020892,Spearman rho,synthetic,0.7502259881340306,False,False,Not statistically significant
+Spearman correlation,library_usage_code,gpa_category,-0.020185484100690064,0.7276909192269939,-0.020185484100690064,Spearman rho,synthetic,0.8287652924803889,False,False,Not statistically significant
+Chi-square test,frequent_ai_usage,high_gpa,0.10063532578510345,0.7510685463103525,0.018315323801405884,Cramer's V,synthetic,0.8287652924803889,False,False,Not statistically significant
+Spearman correlation,academic_support,gpa_category,0.012229620723686337,0.8329287532046058,0.012229620723686337,Spearman rho,synthetic,0.8609256713952432,False,False,Not statistically significant
+Kruskal-Wallis,sleep_hours,gpa_category,0.8643482213701708,0.8340217441641419,0.0,Adjusted rank effect size,synthetic,0.8609256713952432,False,False,Not statistically significant
+Spearman correlation,sleep_hours_code,gpa_category,0.005326751867467503,0.9267953395507715,0.005326751867467503,Spearman rho,synthetic,0.9267953395507715,False,False,Not statistically significant

@@ -1,0 +1,2 @@
+observations,predictors,outcome_categories,converged,log_likelihood,aic,bic,mcfadden_pseudo_r2,data_source
+300,7,5,True,-377.41044175175773,776.8208835035155,817.5624907247337,0.06819785663277389,synthetic

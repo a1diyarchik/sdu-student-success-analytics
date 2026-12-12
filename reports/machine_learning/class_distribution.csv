@@ -1,0 +1,7 @@
+dataset,class,records,percentage,data_source
+Full dataset,0,243,81.0,synthetic
+Full dataset,1,57,19.0,synthetic
+Training dataset,0,194,80.83,synthetic
+Training dataset,1,46,19.17,synthetic
+Testing dataset,0,49,81.67,synthetic
+Testing dataset,1,11,18.33,synthetic

@@ -1,0 +1,11 @@
+metric,value
+Data source,Synthetic
+Original records,300
+Clean records,300
+Original columns,24
+Final columns,60
+Duplicate rows removed,0
+Missing values before,63
+Optional responses handled,63
+Structural missing values,54
+Quality checks passed,8

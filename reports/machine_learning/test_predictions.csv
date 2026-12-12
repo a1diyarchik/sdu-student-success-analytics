@@ -1,0 +1,61 @@
+synthetic_id,faculty,actual_class,risk_probability,default_prediction,optimized_prediction,data_source,prediction_correct,prediction_result
+SIM-284,Law and Social Sciences (scenario),0,0.07022112437488685,0,0,synthetic,1,True Negative
+SIM-074,Education and Humanities (scenario),0,0.14072449415091773,0,1,synthetic,0,False Positive
+SIM-253,Engineering and Natural Sciences (scenario),0,0.1649471526078272,0,1,synthetic,0,False Positive
+SIM-285,Law and Social Sciences (scenario),0,0.26330253764724765,0,1,synthetic,0,False Positive
+SIM-109,Engineering and Natural Sciences (scenario),0,0.25837403909652024,0,1,synthetic,0,False Positive
+SIM-277,Engineering and Natural Sciences (scenario),0,0.09591491196354664,0,0,synthetic,1,True Negative
+SIM-124,Engineering and Natural Sciences (scenario),0,0.19487071207218237,0,1,synthetic,0,False Positive
+SIM-058,Education and Humanities (scenario),0,0.13063383354851463,0,0,synthetic,1,True Negative
+SIM-001,Law and Social Sciences (scenario),1,0.43564654794156976,0,1,synthetic,1,True Positive
+SIM-061,Engineering and Natural Sciences (scenario),0,0.049321165776815216,0,0,synthetic,1,True Negative
+SIM-226,Business (scenario),0,0.26612924155298556,0,1,synthetic,0,False Positive
+SIM-192,Law and Social Sciences (scenario),0,0.21189849289082488,0,1,synthetic,0,False Positive
+SIM-003,Law and Social Sciences (scenario),0,0.07678199792943989,0,0,synthetic,1,True Negative
+SIM-105,Law and Social Sciences (scenario),1,0.2720102009574793,0,1,synthetic,1,True Positive
+SIM-170,Education and Humanities (scenario),1,0.4157213585254383,0,1,synthetic,1,True Positive
+SIM-196,Law and Social Sciences (scenario),1,0.3050051760752595,0,1,synthetic,1,True Positive
+SIM-267,Business (scenario),0,0.1514155610588869,0,1,synthetic,0,False Positive
+SIM-162,Engineering and Natural Sciences (scenario),0,0.23728205096622548,0,1,synthetic,0,False Positive
+SIM-235,Law and Social Sciences (scenario),0,0.14017285881422106,0,1,synthetic,0,False Positive
+SIM-189,Education and Humanities (scenario),1,0.13972603665386996,0,1,synthetic,1,True Positive
+SIM-063,Business (scenario),0,0.06943671418380322,0,0,synthetic,1,True Negative
+SIM-204,Business (scenario),0,0.4216692970783459,0,1,synthetic,0,False Positive
+SIM-144,Law and Social Sciences (scenario),0,0.23842029719261415,0,1,synthetic,0,False Positive
+SIM-240,Business (scenario),0,0.0630887780596539,0,0,synthetic,1,True Negative
+SIM-024,Engineering and Natural Sciences (scenario),0,0.3642589692861395,0,1,synthetic,0,False Positive
+SIM-025,Engineering and Natural Sciences (scenario),0,0.1453514023227157,0,1,synthetic,0,False Positive
+SIM-291,Business (scenario),0,0.1141438259421436,0,0,synthetic,1,True Negative
+SIM-188,Education and Humanities (scenario),1,0.3781931996387197,0,1,synthetic,1,True Positive
+SIM-068,Engineering and Natural Sciences (scenario),0,0.15855633871784158,0,1,synthetic,0,False Positive
+SIM-018,Law and Social Sciences (scenario),0,0.06626259682514282,0,0,synthetic,1,True Negative
+SIM-065,Law and Social Sciences (scenario),0,0.09335621076237953,0,0,synthetic,1,True Negative
+SIM-127,Engineering and Natural Sciences (scenario),1,0.43901505913152966,0,1,synthetic,1,True Positive
+SIM-116,Law and Social Sciences (scenario),0,0.10193513856748915,0,0,synthetic,1,True Negative
+SIM-069,Law and Social Sciences (scenario),0,0.22554732564559396,0,1,synthetic,0,False Positive
+SIM-214,Education and Humanities (scenario),0,0.31388378018060764,0,1,synthetic,0,False Positive
+SIM-149,Law and Social Sciences (scenario),0,0.19522624446491432,0,1,synthetic,0,False Positive
+SIM-161,Education and Humanities (scenario),0,0.43564654794156976,0,1,synthetic,0,False Positive
+SIM-281,Law and Social Sciences (scenario),1,0.2858815823693026,0,1,synthetic,1,True Positive
+SIM-129,Education and Humanities (scenario),0,0.09816728587101976,0,0,synthetic,1,True Negative
+SIM-263,Education and Humanities (scenario),0,0.03111466513199903,0,0,synthetic,1,True Negative
+SIM-255,Engineering and Natural Sciences (scenario),0,0.1335637387803428,0,0,synthetic,1,True Negative
+SIM-128,Business (scenario),0,0.29792218534095344,0,1,synthetic,0,False Positive
+SIM-085,Business (scenario),0,0.06819664804219999,0,0,synthetic,1,True Negative
+SIM-106,Engineering and Natural Sciences (scenario),0,0.12329723776163659,0,0,synthetic,1,True Negative
+SIM-046,Business (scenario),0,0.1735076228727763,0,1,synthetic,0,False Positive
+SIM-237,Law and Social Sciences (scenario),0,0.053472299404683135,0,0,synthetic,1,True Negative
+SIM-090,Law and Social Sciences (scenario),0,0.1393011744005287,0,1,synthetic,0,False Positive
+SIM-295,Engineering and Natural Sciences (scenario),0,0.09557132855778155,0,0,synthetic,1,True Negative
+SIM-151,Education and Humanities (scenario),1,0.07587227433974804,0,0,synthetic,0,False Negative
+SIM-234,Education and Humanities (scenario),0,0.22198910114373638,0,1,synthetic,0,False Positive
+SIM-201,Law and Social Sciences (scenario),0,0.2530447567852868,0,1,synthetic,0,False Positive
+SIM-254,Engineering and Natural Sciences (scenario),0,0.2348816289150584,0,1,synthetic,0,False Positive
+SIM-190,Business (scenario),0,0.2369358436438672,0,1,synthetic,0,False Positive
+SIM-287,Business (scenario),0,0.116659263394478,0,0,synthetic,1,True Negative
+SIM-133,Education and Humanities (scenario),0,0.045102388512554235,0,0,synthetic,1,True Negative
+SIM-112,Engineering and Natural Sciences (scenario),1,0.20004434417442374,0,1,synthetic,1,True Positive
+SIM-077,Engineering and Natural Sciences (scenario),1,0.06064468700215136,0,0,synthetic,0,False Negative
+SIM-135,Education and Humanities (scenario),0,0.19487071207218237,0,1,synthetic,0,False Positive
+SIM-220,Business (scenario),0,0.16458601817622406,0,1,synthetic,0,False Positive
+SIM-299,Engineering and Natural Sciences (scenario),0,0.5221717496187173,1,1,synthetic,0,False Positive

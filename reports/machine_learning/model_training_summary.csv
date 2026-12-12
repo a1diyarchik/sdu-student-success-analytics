@@ -1,0 +1,2 @@
+training_records,models_compared,experiments,parameter_combinations,best_model,best_feature_set,cv_average_precision,cv_roc_auc,baseline_average_precision,beats_baseline,optimized_threshold,training_time_seconds,quality_checks_passed,data_source
+240,5,9,161,gradient_boosting,extended,0.4202406349012887,0.6652878992352675,0.19166666666666668,True,0.13617041259557636,69.11,6,synthetic

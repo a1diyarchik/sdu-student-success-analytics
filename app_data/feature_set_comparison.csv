@@ -1,0 +1,5 @@
+model,base,extended,extended_improvement,preferred_feature_set,data_source
+gradient_boosting,0.4148373864272946,0.4202406349012887,0.005403248473994093,extended,synthetic
+logistic_regression,0.37923197102220796,0.38744514806639235,0.008213177044184394,extended,synthetic
+random_forest,0.3599797355547075,0.38000361605756205,0.02002388050285453,extended,synthetic
+support_vector_machine,0.3420733865514144,0.3585751857714235,0.016501799220009106,extended,synthetic

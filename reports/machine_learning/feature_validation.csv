@@ -1,0 +1,9 @@
+check,passed
+No missing features,True
+All features numeric,True
+All features finite,True
+Unique feature names,True
+Valid binary target,True
+Matching row counts,True
+No excluded variables,True
+Synthetic source preserved,True

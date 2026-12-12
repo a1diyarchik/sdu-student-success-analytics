@@ -1,0 +1,45 @@
+
+{
+  "name": "SDU Academic Analytics",
+  "dataColors": [
+    "#2C5530",
+    "#739E82",
+    "#D38B5D",
+    "#99621E",
+    "#F3FFB6",
+    "#A8C3A0",
+    "#C2A67D",
+    "#58785D"
+  ],
+  "background": "#F8FAF0",
+  "foreground": "#2C5530",
+  "tableAccent": "#739E82",
+  "good": "#2C5530",
+  "neutral": "#99621E",
+  "bad": "#D38B5D",
+  "maximum": "#2C5530",
+  "center": "#739E82",
+  "minimum": "#F3FFB6",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI",
+      "fontSize": 14,
+      "color": "#2C5530"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#2C5530"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#2C5530"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#2C5530"
+    }
+  }
+}

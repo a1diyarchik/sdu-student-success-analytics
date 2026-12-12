@@ -1,0 +1,9 @@
+check,passed
+Unique record IDs,True
+All records retained,True
+No duplicate rows,True
+Synthetic source preserved,True
+Valid GPA categories,True
+Valid attendance categories,True
+Valid challenge counts,True
+Only structural missing values,True

@@ -1,0 +1,14 @@
+variable,label,spearman_rho,p_value,strength,direction
+study_hours_code,Study hours,0.29068323076935876,2.977782155570575e-07,Weak,Positive
+deadline_completion_code,Deadline completion,0.21486299558845615,0.00017691260367355558,Weak,Positive
+attendance_code,Attendance,0.15020187337985705,0.00917377248966745,Weak,Positive
+time_management,Time management,0.06147160082911222,0.28856337064256443,Negligible,Positive
+study_environment,Study environment,0.039128794628634465,0.4995741736993671,Negligible,Positive
+ai_frequency_code,AI frequency,0.029863140732024927,0.606413013627034,Negligible,Positive
+online_resources_code,Online resources,0.02767898202020892,0.6330031774880883,Negligible,Positive
+academic_support,Academic support,0.012229620723686337,0.8329287532046058,Negligible,Positive
+sleep_hours_code,Sleep duration,0.005326751867467503,0.9267953395507715,Negligible,Positive
+library_usage_code,Library usage,-0.020185484100690064,0.7276909192269939,Negligible,Negative
+employment_hours_code,Employment hours,-0.07507030765529828,0.1947488564398203,Negligible,Negative
+academic_stress_code,Academic stress,-0.1902906066803944,0.0009246984877147846,Weak,Negative
+workload_difficulty,Academic workload,-0.23903759147696707,2.8670517380571133e-05,Weak,Negative

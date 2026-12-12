@@ -1,0 +1,25 @@
+column,count,unique,top,freq,mean,std,min,25%,50%,75%,max
+synthetic_id,300,300,SIM-001,1,,,,,,,
+data_source,300,1,synthetic,300,,,,,,,
+faculty,300,4,Law and Social Sciences (scenario),83,,,,,,,
+study_year,300,4,3rd,87,,,,,,,
+gpa_range,300,5,2.50–2.99,114,,,,,,,
+academic_satisfaction,300.0,,,,3.243333333333333,1.21478718929413,1.0,2.0,3.0,4.0,5.0
+study_hours,300,5,21+,65,,,,,,,
+attendance,300,5,85–94%,98,,,,,,,
+deadline_completion,300,5,Rarely,83,,,,,,,
+time_management,300.0,,,,2.96,1.1929559139838446,1.0,2.0,3.0,4.0,5.0
+workload_difficulty,300.0,,,,3.08,1.416670929234849,1.0,2.0,3.0,4.0,5.0
+sleep_hours,300,4,5–6,77,,,,,,,
+employment_hours,300,5,0,139,,,,,,,
+academic_stress,300,5,Sometimes,69,,,,,,,
+study_environment,300.0,,,,3.046666666666667,1.4345785470237677,1.0,2.0,3.0,4.0,5.0
+ai_frequency,300,5,Daily,78,,,,,,,
+ai_purposes,300,77,I do not use AI,54,,,,,,,
+ai_helpfulness,300,6,2,59,,,,,,,
+online_resources,300,5,Often,73,,,,,,,
+library_usage,300,5,Daily,71,,,,,,,
+academic_support,300.0,,,,2.9166666666666665,1.3866499977559141,1.0,2.0,3.0,4.0,5.0
+academic_challenges,300,101,Limited resources,30,,,,,,,
+university_satisfaction,300.0,,,,2.9033333333333333,1.435569022006735,1.0,2.0,3.0,4.0,5.0
+improvements,237,5,Flexible consultation hours,53,,,,,,,

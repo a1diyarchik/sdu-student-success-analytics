@@ -1,0 +1,6 @@
+check,passed
+Expected row count,True
+Expected column count,True
+Unique record IDs,True
+Synthetic data source,True
+Valid rating scales,True

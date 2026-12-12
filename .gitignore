@@ -1,0 +1,62 @@
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+*.iml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Confidential student data
+data/raw/
+data/processed/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+
+# Model artifacts
+models/*.pkl
+models/*.joblib
+
+# Environment variables
+.env
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db
+# Streamlit deployment assets
+!app_data/
+!app_data/*.csv
+!app_data/*.json
+!app_data/*.txt
+!app_data/best_model.joblib
+
+# IDE files
+.idea/
+*.iml
+
+# Backup files
+*.bak
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local model artifacts
+models/*.joblib
+models/*.pkl
+
+# Streamlit deployment assets
+!app_data/
+!app_data/*.csv
+!app_data/*.json
+!app_data/*.txt
+!app_data/best_model.joblib

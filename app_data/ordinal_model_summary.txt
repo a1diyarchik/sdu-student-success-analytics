@@ -1,0 +1,33 @@
+DATA SOURCE: SYNTHETIC
+
+                             OrderedModel Results                             
+==============================================================================
+Dep. Variable:           gpa_category   Log-Likelihood:                -377.41
+Model:                   OrderedModel   AIC:                             776.8
+Method:            Maximum Likelihood   BIC:                             817.6
+Date:                Sat, 12 Dec 2026                                         
+Time:                        19:30:16                                         
+No. Observations:                 300                                         
+Df Residuals:                     289                                         
+Df Model:                           7                                         
+=========================================================================================
+                            coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------
+study_hours_code          0.3768      0.077      4.881      0.000       0.225       0.528
+attendance_code           0.3498      0.101      3.462      0.001       0.152       0.548
+workload_difficulty      -0.3589      0.079     -4.541      0.000      -0.514      -0.204
+employment_hours_code    -0.0158      0.089     -0.177      0.859      -0.190       0.158
+sleep_hours_code         -0.0108      0.098     -0.110      0.912      -0.203       0.181
+ai_frequency_code         0.0522      0.075      0.693      0.488      -0.095       0.200
+academic_support          0.0033      0.078      0.042      0.966      -0.149       0.156
+0/1                      -3.3300      0.622     -5.350      0.000      -4.550      -2.110
+1/2                       0.8850      0.154      5.755      0.000       0.584       1.186
+2/3                       0.6744      0.084      7.999      0.000       0.509       0.840
+3/4                       0.7535      0.094      8.003      0.000       0.569       0.938
+=========================================================================================
+
+Methodological limitations:
+Proportional odds assumption not tested.
+Ordinal predictors treated as numeric scores.
+Results demonstrate simulated associations.
+No real-world inference or causal claims.

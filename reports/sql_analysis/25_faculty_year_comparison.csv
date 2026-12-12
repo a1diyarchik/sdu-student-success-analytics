@@ -1,0 +1,17 @@
+﻿faculty,study_year,total_records,group_high_gpa_rate,faculty_high_gpa_rate,difference_percentage_points,group_high_stress_rate,rank_within_faculty
+Business (scenario),3rd,20,40.0,34.25,5.75,30.0,1
+Business (scenario),1st,24,37.5,34.25,3.25,37.5,2
+Business (scenario),4th,17,29.41,34.25,-4.84,41.18,3
+Business (scenario),2nd,12,25.0,34.25,-9.25,41.67,4
+Education and Humanities (scenario),1st,16,68.75,43.75,25.0,25.0,1
+Education and Humanities (scenario),3rd,18,38.89,43.75,-4.86,55.56,2
+Education and Humanities (scenario),2nd,13,38.46,43.75,-5.29,23.08,3
+Education and Humanities (scenario),4th,17,29.41,43.75,-14.34,47.06,4
+Engineering and Natural Sciences (scenario),1st,24,50.0,45.0,5.0,33.33,1
+Engineering and Natural Sciences (scenario),3rd,28,50.0,45.0,5.0,50.0,1
+Engineering and Natural Sciences (scenario),4th,15,46.67,45.0,1.67,33.33,2
+Engineering and Natural Sciences (scenario),2nd,13,23.08,45.0,-21.92,53.85,3
+Law and Social Sciences (scenario),1st,22,54.55,48.19,6.36,45.45,1
+Law and Social Sciences (scenario),3rd,21,52.38,48.19,4.19,28.57,2
+Law and Social Sciences (scenario),4th,16,50.0,48.19,1.81,37.5,3
+Law and Social Sciences (scenario),2nd,24,37.5,48.19,-10.69,50.0,4

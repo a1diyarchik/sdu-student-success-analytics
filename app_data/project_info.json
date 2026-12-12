@@ -1,0 +1,38 @@
+{
+    "project_name": "SDU Student Success Analytics",
+    "subtitle": "Academic Decision Support System",
+    "author": "Aldiyar Nassyrov",
+    "project_type": "Independent Educational Analytics Portfolio Project",
+    "institution_context": "SDU University, Kazakhstan",
+    "data_source": "Synthetic demonstration data",
+    "total_records": 300,
+    "raw_columns": 24,
+    "cleaned_columns": 60,
+    "sql_queries": 25,
+    "statistical_tests": 32,
+    "models_compared": 5,
+    "visualizations": 35,
+    "technologies": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "SQLite",
+        "SQL",
+        "SciPy",
+        "Statsmodels",
+        "Scikit-learn",
+        "Matplotlib",
+        "Seaborn",
+        "Plotly",
+        "Power BI",
+        "Streamlit"
+    ],
+    "limitations": [
+        "All student records are synthetic.",
+        "Results are not official SDU statistics.",
+        "No real student responses were collected.",
+        "The model demonstrates analytical methods.",
+        "The model is not validated for real student decisions.",
+        "Statistical associations do not establish causality."
+    ]
+}

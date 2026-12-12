@@ -1,0 +1,79 @@
+{
+    "project": "SDU Academic Decision Support System",
+    "data_source": "synthetic",
+    "target": "academic_risk",
+    "target_definition": "GPA below 2.50",
+    "class_labels": {
+        "0": "GPA 2.50 or above",
+        "1": "Academic risk scenario"
+    },
+    "base_features": [
+        "study_year_code",
+        "study_hours_code",
+        "attendance_code",
+        "deadline_completion_code",
+        "time_management",
+        "workload_difficulty",
+        "sleep_hours_code",
+        "employment_hours_code",
+        "academic_stress_code",
+        "study_environment",
+        "ai_frequency_code",
+        "online_resources_code",
+        "library_usage_code",
+        "academic_support"
+    ],
+    "engineered_features": [
+        "study_engagement_score",
+        "academic_pressure_score",
+        "resource_engagement_score",
+        "support_environment_score"
+    ],
+    "all_features": [
+        "study_year_code",
+        "study_hours_code",
+        "attendance_code",
+        "deadline_completion_code",
+        "time_management",
+        "workload_difficulty",
+        "sleep_hours_code",
+        "employment_hours_code",
+        "academic_stress_code",
+        "study_environment",
+        "ai_frequency_code",
+        "online_resources_code",
+        "library_usage_code",
+        "academic_support",
+        "study_engagement_score",
+        "academic_pressure_score",
+        "resource_engagement_score",
+        "support_environment_score"
+    ],
+    "excluded_features": [
+        "gpa_range",
+        "gpa_category",
+        "high_gpa",
+        "low_gpa",
+        "academic_satisfaction",
+        "university_satisfaction",
+        "high_university_satisfaction",
+        "academic_risk",
+        "synthetic_id",
+        "data_source",
+        "faculty",
+        "improvements",
+        "improvements_provided",
+        "ai_helpfulness_score"
+    ],
+    "random_state": 42,
+    "test_size": 0.2,
+    "training_records": 240,
+    "testing_records": 60,
+    "limitations": [
+        "Synthetic demonstration dataset",
+        "No real student predictions",
+        "Composite scores are not validated",
+        "Target threshold is a scenario assumption",
+        "No temporal validation is possible"
+    ]
+}

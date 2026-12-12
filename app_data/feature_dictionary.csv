@@ -1,0 +1,19 @@
+feature,description,feature_type,minimum,maximum,missing_values
+study_year_code,Study year encoded from 1 to 4,Base,1.0,4.0,0
+study_hours_code,Weekly independent study category,Base,0.0,4.0,0
+attendance_code,Attendance percentage category,Base,0.0,4.0,0
+deadline_completion_code,Assignment deadline completion frequency,Base,0.0,4.0,0
+time_management,Time management rating from 1 to 5,Base,1.0,5.0,0
+workload_difficulty,Perceived academic workload rating,Base,1.0,5.0,0
+sleep_hours_code,Ordered sleep duration category,Base,0.0,3.0,0
+employment_hours_code,Weekly paid employment category,Base,0.0,4.0,0
+academic_stress_code,Academic stress frequency,Base,0.0,4.0,0
+study_environment,Study environment rating,Base,1.0,5.0,0
+ai_frequency_code,Frequency of AI tool usage,Base,0.0,4.0,0
+online_resources_code,Frequency of online resource usage,Base,0.0,4.0,0
+library_usage_code,Frequency of library resource usage,Base,0.0,4.0,0
+academic_support,Academic support rating,Base,1.0,5.0,0
+study_engagement_score,Composite study engagement score,Engineered,0.0,100.0,0
+academic_pressure_score,Composite academic pressure score,Engineered,0.0,100.0,0
+resource_engagement_score,Composite educational resource score,Engineered,0.0,100.0,0
+support_environment_score,Composite support environment score,Engineered,0.0,100.0,0

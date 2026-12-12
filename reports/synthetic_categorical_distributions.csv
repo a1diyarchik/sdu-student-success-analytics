@@ -1,0 +1,48 @@
+variable,category,count,percentage
+faculty,Law and Social Sciences (scenario),83,27.67
+faculty,Engineering and Natural Sciences (scenario),80,26.67
+faculty,Business (scenario),73,24.33
+faculty,Education and Humanities (scenario),64,21.33
+study_year,3rd,87,29.0
+study_year,1st,86,28.67
+study_year,4th,65,21.67
+study_year,2nd,62,20.67
+gpa_range,2.50–2.99,114,38.0
+gpa_range,3.00–3.49,99,33.0
+gpa_range,2.00–2.49,50,16.67
+gpa_range,3.50–4.00,30,10.0
+gpa_range,Below 2.00,7,2.33
+study_hours,21+,65,21.67
+study_hours,11–15,62,20.67
+study_hours,6–10,61,20.33
+study_hours,0–5,56,18.67
+study_hours,16–20,56,18.67
+attendance,85–94%,98,32.67
+attendance,95–100%,90,30.0
+attendance,70–84%,74,24.67
+attendance,50–69%,24,8.0
+attendance,Below 50%,14,4.67
+sleep_hours,5–6,77,25.67
+sleep_hours,Below 5,77,25.67
+sleep_hours,9+,73,24.33
+sleep_hours,7–8,73,24.33
+employment_hours,0,139,46.33
+employment_hours,1–10,59,19.67
+employment_hours,11–20,55,18.33
+employment_hours,21–30,36,12.0
+employment_hours,31+,11,3.67
+academic_stress,Sometimes,69,23.0
+academic_stress,Always,64,21.33
+academic_stress,Rarely,60,20.0
+academic_stress,Often,56,18.67
+academic_stress,Never,51,17.0
+ai_frequency,Daily,78,26.0
+ai_frequency,Often,74,24.67
+ai_frequency,Never,54,18.0
+ai_frequency,Rarely,47,15.67
+ai_frequency,Sometimes,47,15.67
+library_usage,Daily,71,23.67
+library_usage,Often,67,22.33
+library_usage,Rarely,59,19.67
+library_usage,Never,52,17.33
+library_usage,Sometimes,51,17.0

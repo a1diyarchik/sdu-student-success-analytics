@@ -1,0 +1,70 @@
+{
+    "study_year_code": {
+        "1st year": 1,
+        "2nd year": 2,
+        "3rd year": 3,
+        "4th year": 4
+    },
+    "study_hours_code": {
+        "0-5 hours": 0,
+        "6-10 hours": 1,
+        "11-15 hours": 2,
+        "16-20 hours": 3,
+        "21+ hours": 4
+    },
+    "attendance_code": {
+        "Below 50%": 0,
+        "50-69%": 1,
+        "70-84%": 2,
+        "85-94%": 3,
+        "95-100%": 4
+    },
+    "deadline_completion_code": {
+        "Never": 0,
+        "Rarely": 1,
+        "Sometimes": 2,
+        "Often": 3,
+        "Always": 4
+    },
+    "sleep_hours_code": {
+        "Below 5 hours": 0,
+        "5-6 hours": 1,
+        "7-8 hours": 2,
+        "9+ hours": 3
+    },
+    "employment_hours_code": {
+        "Not employed": 0,
+        "1-10 hours": 1,
+        "11-20 hours": 2,
+        "21-30 hours": 3,
+        "31+ hours": 4
+    },
+    "academic_stress_code": {
+        "Never": 0,
+        "Rarely": 1,
+        "Sometimes": 2,
+        "Often": 3,
+        "Always": 4
+    },
+    "ai_frequency_code": {
+        "Never": 0,
+        "Rarely": 1,
+        "Sometimes": 2,
+        "Often": 3,
+        "Daily": 4
+    },
+    "online_resources_code": {
+        "Never": 0,
+        "Rarely": 1,
+        "Sometimes": 2,
+        "Often": 3,
+        "Daily": 4
+    },
+    "library_usage_code": {
+        "Never": 0,
+        "Rarely": 1,
+        "Sometimes": 2,
+        "Often": 3,
+        "Daily": 4
+    }
+}

@@ -1,0 +1,183 @@
+type,name,tbl_name,sql
+index,idx_ai_usage,student_records,"CREATE INDEX idx_ai_usage
+                           ON student_records(ai_frequency_code)"
+index,idx_attendance,student_records,"CREATE INDEX idx_attendance
+                           ON student_records(attendance_code)"
+index,idx_faculty,student_records,"CREATE INDEX idx_faculty
+                           ON student_records(faculty)"
+index,idx_gpa,student_records,"CREATE INDEX idx_gpa
+                           ON student_records(gpa_category)"
+index,idx_student_id,student_records,"CREATE UNIQUE INDEX idx_student_id
+                           ON student_records(synthetic_id)"
+index,idx_study_year,student_records,"CREATE INDEX idx_study_year
+                           ON student_records(study_year_code)"
+table,student_records,student_records,"CREATE TABLE ""student_records"" (
+""synthetic_id"" TEXT,
+  ""data_source"" TEXT,
+  ""faculty"" TEXT,
+  ""study_year"" TEXT,
+  ""gpa_range"" TEXT,
+  ""academic_satisfaction"" INTEGER,
+  ""study_hours"" TEXT,
+  ""attendance"" TEXT,
+  ""deadline_completion"" TEXT,
+  ""time_management"" INTEGER,
+  ""workload_difficulty"" INTEGER,
+  ""sleep_hours"" TEXT,
+  ""employment_hours"" TEXT,
+  ""academic_stress"" TEXT,
+  ""study_environment"" INTEGER,
+  ""ai_frequency"" TEXT,
+  ""ai_purposes"" TEXT,
+  ""ai_helpfulness"" TEXT,
+  ""online_resources"" TEXT,
+  ""library_usage"" TEXT,
+  ""academic_support"" INTEGER,
+  ""academic_challenges"" TEXT,
+  ""university_satisfaction"" INTEGER,
+  ""improvements"" TEXT,
+  ""improvements_provided"" INTEGER,
+  ""study_year_code"" INTEGER,
+  ""gpa_category"" INTEGER,
+  ""study_hours_code"" INTEGER,
+  ""attendance_code"" INTEGER,
+  ""sleep_hours_code"" INTEGER,
+  ""employment_hours_code"" INTEGER,
+  ""deadline_completion_code"" INTEGER,
+  ""academic_stress_code"" INTEGER,
+  ""ai_frequency_code"" INTEGER,
+  ""online_resources_code"" INTEGER,
+  ""library_usage_code"" INTEGER,
+  ""ai_user"" INTEGER,
+  ""ai_helpfulness_score"" REAL,
+  ""ai_understanding"" INTEGER,
+  ""ai_coding"" INTEGER,
+  ""ai_writing"" INTEGER,
+  ""ai_exam_preparation"" INTEGER,
+  ""ai_research"" INTEGER,
+  ""challenge_time_management"" INTEGER,
+  ""challenge_difficult_subjects"" INTEGER,
+  ""challenge_workload"" INTEGER,
+  ""challenge_motivation"" INTEGER,
+  ""challenge_language"" INTEGER,
+  ""challenge_resources"" INTEGER,
+  ""ai_purpose_count"" INTEGER,
+  ""academic_challenge_count"" INTEGER,
+  ""high_gpa"" INTEGER,
+  ""low_gpa"" INTEGER,
+  ""high_attendance"" INTEGER,
+  ""employed"" INTEGER,
+  ""frequent_ai_usage"" INTEGER,
+  ""high_stress"" INTEGER,
+  ""high_workload"" INTEGER,
+  ""high_university_satisfaction"" INTEGER,
+  ""sleep_7_to_8_hours"" INTEGER
+)"
+view,vw_academic_challenges,vw_academic_challenges,"CREATE VIEW vw_academic_challenges AS
+
+                       SELECT 'Time management' AS challenge,
+                              SUM(challenge_time_management) AS frequency
+                       FROM student_records
+
+                       UNION ALL
+
+                       SELECT 'Difficult subjects',
+                              SUM(challenge_difficult_subjects)
+                       FROM student_records
+
+                       UNION ALL
+
+                       SELECT 'Workload',
+                              SUM(challenge_workload)
+                       FROM student_records
+
+                       UNION ALL
+
+                       SELECT 'Motivation',
+                              SUM(challenge_motivation)
+                       FROM student_records
+
+                       UNION ALL
+
+                       SELECT 'Language barriers',
+                              SUM(challenge_language)
+                       FROM student_records
+
+                       UNION ALL
+
+                       SELECT 'Limited resources',
+                              SUM(challenge_resources)
+                       FROM student_records"
+view,vw_academic_overview,vw_academic_overview,"CREATE VIEW vw_academic_overview AS
+                       SELECT
+                           COUNT(*) AS total_records,
+                           SUM(high_gpa) AS high_gpa_count,
+                           SUM(low_gpa) AS low_gpa_count,
+                           ROUND(AVG(high_gpa) * 100, 2)
+                               AS high_gpa_rate,
+                           ROUND(AVG(low_gpa) * 100, 2)
+                               AS low_gpa_rate,
+                           ROUND(AVG(high_attendance) * 100, 2)
+                               AS high_attendance_rate,
+                           ROUND(AVG(employed) * 100, 2)
+                               AS employment_rate,
+                           ROUND(AVG(frequent_ai_usage) * 100, 2)
+                               AS frequent_ai_usage_rate,
+                           ROUND(AVG(high_stress) * 100, 2)
+                               AS high_stress_rate,
+                           ROUND(AVG(academic_satisfaction), 2)
+                               AS avg_academic_satisfaction,
+                           ROUND(AVG(university_satisfaction), 2)
+                               AS avg_university_satisfaction
+                       FROM student_records"
+view,vw_ai_usage,vw_ai_usage,"CREATE VIEW vw_ai_usage AS
+                       SELECT
+                           ai_frequency,
+                           ai_frequency_code,
+                           COUNT(*) AS total_records,
+                           ROUND(AVG(high_gpa) * 100, 2)
+                                    AS high_gpa_rate,
+                           ROUND(AVG(ai_helpfulness_score), 2)
+                                    AS avg_ai_helpfulness,
+                           ROUND(AVG(academic_satisfaction), 2)
+                                    AS academic_satisfaction
+                       FROM student_records
+                       GROUP BY ai_frequency, ai_frequency_code"
+view,vw_faculty_performance,vw_faculty_performance,"CREATE VIEW vw_faculty_performance AS
+                       SELECT
+                           faculty,
+                           COUNT(*) AS total_records,
+                           SUM(high_gpa) AS high_gpa_count,
+                           ROUND(AVG(high_gpa) * 100, 2)
+                               AS high_gpa_rate,
+                           ROUND(AVG(low_gpa) * 100, 2)
+                               AS low_gpa_rate,
+                           ROUND(AVG(high_attendance) * 100, 2)
+                               AS attendance_rate,
+                           ROUND(AVG(academic_satisfaction), 2)
+                               AS academic_satisfaction,
+                           ROUND(AVG(academic_support), 2)
+                               AS academic_support,
+                           ROUND(AVG(high_stress) * 100, 2)
+                               AS high_stress_rate
+                       FROM student_records
+                       GROUP BY faculty"
+view,vw_study_year_performance,vw_study_year_performance,"CREATE VIEW vw_study_year_performance AS
+                       SELECT
+                           study_year,
+                           study_year_code,
+                           COUNT(*) AS total_records,
+                           ROUND(AVG(high_gpa) * 100, 2)
+                                    AS high_gpa_rate,
+                           ROUND(AVG(low_gpa) * 100, 2)
+                                    AS low_gpa_rate,
+                           ROUND(AVG(high_attendance) * 100, 2)
+                                    AS attendance_rate,
+                           ROUND(AVG(high_stress) * 100, 2)
+                                    AS high_stress_rate,
+                           ROUND(AVG(workload_difficulty), 2)
+                                    AS avg_workload,
+                           ROUND(AVG(university_satisfaction), 2)
+                                    AS university_satisfaction
+                       FROM student_records
+                       GROUP BY study_year, study_year_code"
